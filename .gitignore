@@ -1,0 +1,5 @@
+# Editor settings with paths of one computer
+.vscode/
+
+# Clone of https://github.com/olikraus/u8g2, commit 924f3a9344210c3571fc4cac2b15eab055131ccd
+components/u8g2/
